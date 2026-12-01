@@ -36,7 +36,7 @@ const layout: Layout = (data) => {
         </article>
 
         <div class="author">
-          <div class="picture">${profilePicture()}</div>
+          <div class="picture">${profilePicture({ loading: 'lazy' })}</div>
           <div class="description">
             <div class="name">Written by Tom Herni</div>
             <p>

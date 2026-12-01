@@ -9,7 +9,7 @@ const page: Page = (data) =>
     activePage: 'home',
     content: html`
       <div class="page-home">
-        ${profilePicture()}
+        ${profilePicture({ fetchpriority: 'high' })}
 
         <h1>Hello! My name is <span>Tom</span>,</h1>
 

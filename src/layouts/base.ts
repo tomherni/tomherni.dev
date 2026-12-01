@@ -144,6 +144,12 @@ const layout: Layout = (data) => {
             as="style"
             onload="this.onload=null;this.rel='stylesheet'"
           />
+          <link
+            rel="preload"
+            href="/assets/img/picture.webp"
+            as="image"
+            type="image/webp"
+          />
           <meta name="description" content="${metadata.description}" />
           <meta name="robots" content="index,follow" />
           <link rel="canonical" href="${metadata.url}" />
